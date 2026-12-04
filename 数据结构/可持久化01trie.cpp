@@ -42,7 +42,7 @@ void addEdge(int u, int v, string c) {
 struct trie01 {
     int s[26];
     int ps;
-}tr[N * 30];   //按量开，这里开炸了
+}tr[N * 30]; 
 int cntt;
 int root[N];
 
